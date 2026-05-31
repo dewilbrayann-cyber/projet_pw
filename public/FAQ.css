@@ -1,0 +1,181 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bahnschrift";
+}
+html {
+    background-image: linear-gradient(
+        to left,
+        rgb(50, 50, 109),
+        rgb(13, 6, 42)
+    );
+    font-size: 12px;
+}
+.navbar {
+    position: relative;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+#logo {
+    position: absolute;
+    padding-left: 2%;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(47, 9, 54);
+    color: rgb(248, 255, 224);
+    padding: 20px;
+    padding-left: 15px;
+}
+
+.navbar a:hover {
+    color: rgb(248, 255, 224);
+    text-shadow: 0px 0px 4px rgb(137, 64, 255);
+    transition-duration: 0.3s;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    padding-left: 19%;
+    height: 60px;
+    width: 100%;
+    background-image: linear-gradient(to right, rgb(37, 28, 48), rgb(1, 1, 10));
+}
+#navline {
+    color: rgb(91, 89, 97);
+    padding-left: 15px;
+    font-size: 50px;
+}
+.line {
+    border:1px solid rgb(33, 28, 103);
+}
+body {
+    overflow-x: hidden;
+    min-width: 100vh;
+}
+.ctn {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    /*background: white;*/
+    border-radius: 10px;
+    box-shadow: black;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.image {
+    position: absolute;
+    margin-top: 60px;
+}
+.faq-img {
+    filter: drop-shadow(0 0 10px rgb(46, 9, 168));
+    margin-top: 300px;
+    margin-left: -100px;
+}
+.titre {
+    font-size: 32px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0px 0px 9px blue;
+}
+.ctn-acc {
+    margin-top: 85px;
+    margin-right: -30px;
+    margin-left: 50px;
+    width: 100%;
+    color: white;
+    align-items: flex-end;
+}
+.visible {
+    display: flex;
+    justify-content: space-between;
+}
+.image-img {
+    margin: 0px;
+}
+
+.titquest{
+    margin: 22.4px 0px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.quest-btn {
+    font-size: 1.2rem;
+    background: transparent;
+    border-color: transparent;
+    cursor: pointer;
+}
+.up {
+    display: none;
+    filter: invert(1);
+}
+.down {
+    filter: invert(1);
+}
+.down:hover {
+    transform: scale(2.5);
+}
+.answer {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    display: none;
+    background: white;
+    color:black;
+    border-radius:5px;
+    padding:8px;
+    box-shadow: 0px 0px 25px blue;
+}
+.show-text .answer {
+    display: block;
+}
+.show-text .up {
+    display: inline;
+}
+.show-text .down {
+    display: none;
+}
+@media screen and (min-width: 992px) {
+    .image {
+        width: 920px;
+        height: 0;
+        display: flex;
+    }
+}
+
+
+#navline{
+    color: rgb(91, 89, 97);
+    padding-left:15px;
+    font-size:50px;
+    
+}
+
+.line{
+    color:rgb(45, 31, 54)
+}
+
+footer{
+   position:absolute;
+    margin-top:800px ;
+    width: 100%;
+    display: block;
+}
+
+
+
+
+

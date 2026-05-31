@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:"Bahnschrift";
+    color:rgb(243, 232, 250);
+}
+
+#headerlog{
+    display:flex;
+    justify-content:center;
+}
+
+.navbar { 
+    position: relative; 
+}
+
+body {
+    overflow-x: hidden;
+    background-color:rgb(14, 11, 27);
+}
+
+#logo{
+    position:absolute;
+    padding-left:2%;
+    z-index: 100;
+}
+
+.navbar a{
+    text-decoration: none;
+    font-size: 20px;
+    color:rgb(47, 9, 54);
+    color:rgb(248, 255, 224);
+    padding:20px;
+    padding-left:15px;
+}
+
+.navbar a:hover{
+    color:rgb(248, 255, 224);
+    text-shadow:0px 0px 4px rgb(137, 64, 255);
+    transition-duration:0.3s;
+}
+
+.navbar{
+    display:flex;
+    flex-direction: row;
+    padding-left:19%;
+    height:60px;
+    width:100%;
+    background-image:linear-gradient(to right, rgb(37, 28, 48), rgb(1, 1, 10));
+}
+
+#signouticon{
+    left:85%;
+    top:2%;
+    position:absolute;
+    font-size:70px;
+    color:white;
+    display:flex;
+    gap: 20px;
+    background-color: transparent;
+    border:none;
+    cursor:pointer;
+}
+
+#signouticon:hover{
+    color:rgb(248, 255, 224);
+    text-shadow:0px 0px 3px white;
+    transition-duration:0.3s;
+}
+
+#navline{
+    color: rgb(91, 89, 97);
+    padding-left:15px;
+    font-size:50px;
+    
+}
+
+#quizpic{ /*Image de manette*/
+    padding-top:15px;
+    padding-left:20px;
+}
+
+.line{
+    color:rgb(45, 31, 54)
+}
+
+#quiztext{
+    color:white;
+    padding-top:25px;
+    padding-left:20px;
+    font-size:14px;
+}
+
+#profilepic{
+    padding-top:15px;
+    padding-left:110px;
+}
+
+#profiletext{
+    color:white;
+    padding-top:25px;
+    padding-left:10px;
+    font-size:14px;
+}
+
+
+footer{
+    border: 1px solid black;
+    width: 100%;
+    padding: 20px;
+    background-color: #d6d5dc;
+    color: black;
+    text-align: center;
+    margin-left: 0%;
+
+}
+
+#aboutbody{
+    display:flex;
+    flex-wrap:wrap;
+    margin:1%;
+}
+
+.sec1{
+    margin:1%;
+    border:1px solid rgb(70, 52, 112);
+    padding:4%;
+    background:rgb(36, 29, 49);
+    box-shadow: 0px 0px 2px 0px rgb(161, 161, 255);
+    border-radius: 8px;
+    width:39%;
+}
+
+.sec1 h2{
+    font-size:42px;
+    text-align:center;
+    text-shadow: 0px 0px 6px blue;
+}
+
+.sec1 li{
+    margin:8px;
+    font-size:21px;
+    font-family:"Nyala";
+}
+
+.sec1 p{
+    font-size:21px;
+    padding:6px;
+    font-family:"Nyala";
+    font-style:"light";
+}
+
+table{
+    width:350px;
+    margin:30px;
+}
+

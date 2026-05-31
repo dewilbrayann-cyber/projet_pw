@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@yield('title')</title>
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+</head>
+<body>
+    <!-- Navbar commune -->
+    <div class="navbar">
+        <a href="{{ url('/') }}">Accueil</a>
+        <a href="{{ url('/products') }}">Produits</a>
+        <a href="{{ url('/faq') }}">FAQ</a>
+        <a href="{{ url('/about') }}">About Us</a>
+        <div id="navline">&VerticalSeparator;</div>
+        <img src="{{ asset('images/controller.png') }}" width="40" height="40" id="quizpic">
+        <div id="quiztext">Quiz</div>
+        <img src="{{ asset('images/profile.png') }}" width="40" height="40" id="profilepic">
+        <a href="{{ url('/profile') }}" id="profiletext">Profil</a>
+    </div>
+
+    <hr class="line">
+
+    <!-- Contenu spécifique à chaque page -->
+    <main>
+        @yield('content')
+    </main>
+
+    <footer>&copy; MLID~UNIVEDSCHANG All Right Reserved</footer>
+</body>
+</html>
+@extends('layouts.app')
+
+@section('title', 'À propos de nous')
+
+@section('content')
+    <header id="headerlog">
+        <img src="{{ asset('images/dshardwarer2.png') }}" height="200" width="500" id="biglogo">
+    </header>
+
+    <div id="aboutbody">
+        <section class="sec1">
+            <h2>L'ENTREPRISE</h2>
+            <p>DSCHANG'S HARDWARE (DSH) est un projet didactique...</p>
+            <h3>Nos services</h3>
+            <ul>
+                <li>Présentation de composants populaires</li>
+                <li>Détails sur chaque composant</li>
+                <li>Informations sur les fabricants</li>
+                <li>FAQ exhaustive</li>
+                <li>Quiz de connaissances</li>
+            </ul>
+        </section>
+
+        <section class="sec1">
+            <h2>(BREVE) HISTOIRE</h2>
+            <p>Le projet a vu le jour en 2026...</p>
+            <h2>MISSION ET OBJECTIFS</h2>
+            <h3>Mission</h3>
+            <ul>
+                <li>Édifier les utilisateurs</li>
+                <li>Apporter de la visibilité aux boutiques locales</li>
+                <li>Accompagner les maintenanciers</li>
+                <li>Innover avec le premier site local</li>
+            </ul>
+        </section>
+
+        <section class="sec1">
+            <h2>IV: PRÉSENTATION DE L'ÉQUIPE</h2>
+            <table border style="border-collapse: collapse;">
+                <tr><th>Nom</th><th>Prénom</th></tr>
+                <tr><td>TSASSE</td><td>IVANA</td></tr>
+                <tr><td>NGWE</td><td>LOIC</td></tr>
+                <tr><td>MAGHEU</td><td>MAELLE</td></tr>
+                <tr><td>NGALEU</td><td>DEWIL</td></tr>
+            </table>
+        </section>
+
+        <section class="sec1">
+            <h3>V: POINTS FORTS</h3>
+            <ul>
+                <li>Simplicité</li>
+                <li>Innovation</li>
+                <li>Sécurité</li>
+                <li>Rapidité</li>
+            </ul>
+        </section>
+    </div>
+@endsection
